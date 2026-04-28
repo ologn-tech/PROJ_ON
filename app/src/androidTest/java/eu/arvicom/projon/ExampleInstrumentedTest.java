@@ -1,4 +1,4 @@
-package com.arspectra.projon;
+package eu.arvicom.projon;
 
 import android.content.Context;
 

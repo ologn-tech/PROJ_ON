@@ -1,4 +1,4 @@
-package com.arspectra.projon;
+package eu.arvicom.projon;
 
 import org.junit.Test;
 

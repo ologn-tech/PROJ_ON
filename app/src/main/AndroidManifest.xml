@@ -14,7 +14,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PROJ_ON">
         <activity
-            android:name=".MainActivity"
+            android:name="eu.arvicom.projon.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -24,7 +24,7 @@
         </activity>
 
         <receiver
-            android:name=".MyAdminReceiver"
+            android:name="eu.arvicom.projon.MyAdminReceiver"
             android:exported="true"
             android:permission="android.permission.BIND_DEVICE_ADMIN">
             <meta-data

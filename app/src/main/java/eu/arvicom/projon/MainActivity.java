@@ -1,4 +1,4 @@
-package com.arspectra.projon;
+package eu.arvicom.projon;
 
 import android.app.admin.DevicePolicyManager;
 import android.content.ComponentName;
