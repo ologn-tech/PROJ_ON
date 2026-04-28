@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.arspectra.projon"
+    namespace = "eu.arvicom.projon"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.arspectra.projon"
+        applicationId = "eu.arvicom.projon"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
