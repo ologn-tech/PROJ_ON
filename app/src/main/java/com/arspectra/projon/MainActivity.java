@@ -8,7 +8,6 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.PowerManager;
-import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 
@@ -76,21 +75,14 @@ public class MainActivity extends AppCompatActivity {
         new Thread(() -> {
             CommandResult suResult = tryRunCommand(new String[]{"su", "-c", command}, "su");
             if (suResult.exitCode == 0) {
-                Log.i("MainActivity", "setprop succeeded via su");
                 return;
             }
 
             CommandResult shResult = tryRunCommand(new String[]{"sh", "-c", command}, "sh");
             if (shResult.exitCode == 0) {
-                Log.i("MainActivity", "setprop succeeded via sh");
                 return;
             }
 
-            Log.e(
-                    "MainActivity",
-                    "setprop failed. su exit=" + suResult.exitCode + " err=" + suResult.stderr
-                            + " | sh exit=" + shResult.exitCode + " err=" + shResult.stderr
-            );
         }).start();
     }
 
@@ -98,7 +90,6 @@ public class MainActivity extends AppCompatActivity {
         try {
             return runCommand(commandParts);
         } catch (Exception e) {
-            Log.w("MainActivity", label + " command unavailable: " + e.getMessage());
             return new CommandResult(-1, e.toString());
         }
     }
